@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+body {
+  background: #020617;
+  color: white;
+  font-family: Inter, sans-serif;
+}
+
+.page-container {
+  padding: 2rem;
+}
+
+.glass-card {
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgb(30 41 59);
+  border-radius: 1.5rem;
+  backdrop-filter: blur(12px);
+}
+
+.primary-btn {
+  background: linear-gradient(
+    to right,
+    #8b5cf6,
+    #06b6d4
+  );
+
+  padding: 0.85rem 1.5rem;
+
+  border-radius: 1rem;
+
+  font-weight: 600;
+
+  transition: 0.2s ease;
+}
+
+.primary-btn:hover {
+  transform: scale(1.03);
+}
